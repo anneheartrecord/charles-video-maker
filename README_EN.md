@@ -47,6 +47,8 @@ Then tell your agent what you want:
 Turn this article into a 60-second vertical video with voiceover and subtitles
 ```
 
+To try the script-to-video workflow in a browser without installing Python, FFmpeg, or Playwright locally, you can also [upload a script or article to generate a narrated vertical video online](https://socialistic.ai/en/skill/charles-video-maker-57a278?utm_source=github&utm_medium=readme&utm_campaign=20261220-trendy-video-script-tools&utm_content=hyperlink) (runs the standard mode with no local setup or API key required).
+
 ## What it does
 
 | Capability | In one line | Good for |
