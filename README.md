@@ -47,6 +47,8 @@ npx skills add anneheartrecord/charles-video-maker
 把这篇文章做成一条 60 秒的竖版视频，要配音和字幕
 ```
 
+不想本地配 Python / FFmpeg / Playwright 环境的话，也可以直接在浏览器里[上传文字稿或文章，在线生成带配音、字幕与封面的竖版视频](https://socialistic.ai/zh/skill/charles-video-maker-57a278?utm_source=github&utm_medium=readme&utm_campaign=20261220-trendy-video-script-tools&utm_content=hyperlink)（运行普通文字稿转视频流程，无需安装或填写 API Key）。
+
 ## 它能做什么
 
 | 能力 | 一句话 | 适合 |
